@@ -44,6 +44,7 @@ jobs:
               run: hugo --minify --gc
 
             - name: Deploy 🚀
+              if: github.event_name == 'push'
               uses: JamesIves/github-pages-deploy-action@v4
               with:
                   branch: gh-pages
@@ -52,9 +53,11 @@ jobs:
                   single-commit: true
 
             - name: Wait for GitHub Pages deployment
+              if: github.event_name == 'push'
               run: sleep 60
 
             - name: Purge Cloudflare Cache ☁️
+              if: github.event_name == 'push'
               run: |
                   echo "Purging Cloudflare cache..."
                   curl -X POST "https://api.cloudflare.com/client/v4/zones/${{ secrets.CF_ZONE_ID }}/purge_cache" \
