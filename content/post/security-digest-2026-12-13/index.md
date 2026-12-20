@@ -2,6 +2,7 @@
 
 title: "NemesIIS Worm Exploits Critical IIS Flaw, Hits US Government Servers"
 date: 2026-12-20T00:22:39Z
+image: cover.png
 draft: false
 author: "Mohamed AIT OUAARAB"
 categories: ["Security News"]
