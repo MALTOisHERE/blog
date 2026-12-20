@@ -1,6 +1,6 @@
 ---
 
-title: "Security Digest: Week of Dec 13-20, 2026"
+title: "NemesIIS Worm Exploits Critical IIS Flaw, Hits US Government Servers"
 date: 2026-12-20T00:22:39Z
 draft: false
 author: "Mohamed AIT OUAARAB"
@@ -9,8 +9,6 @@ tags: ["cybersecurity", "weekly-digest", "news"]
 description: "This week's CVEs, breaches, and security research, summarized for practitioners."
 
 ---
-
-# Security Digest: Week of Dec 13-20, 2026
 
 ## New CVEs & Patches
 
