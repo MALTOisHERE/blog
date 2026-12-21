@@ -4,6 +4,15 @@ Welcome to the source code of my personal blog, where I write about Cyber Securi
 
 **Live Site:** [https://blog.malto.icu](https://blog.malto.icu)
 
+## 📰 Weekly security digest
+
+Most `content/post/security-digest-*` posts are not written here by hand.
+[MALTOisHERE/huginn](https://github.com/MALTOisHERE/huginn) runs weekly on
+its own schedule, drafts a digest from the week's security news and CVEs,
+and opens a pull request against this repo with the post and its cover
+image. It never pushes directly to `master`, every post lands as a PR for
+manual review and merge first.
+
 ## 🛠 Tech Stack
 
 This blog is built using the following technologies:
