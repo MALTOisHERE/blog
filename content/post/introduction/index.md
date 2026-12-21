@@ -2,7 +2,7 @@
 
 title: "Welcome — My Cyber Journey"
 date: 2025-11-10T13:00:00+01:00
-image: cover.jpg
+image: cover.png
 draft: false
 author: "Mohamed AIT OUAARAB"
 categories: ["Introduction", "Blog"]
