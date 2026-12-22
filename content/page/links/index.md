@@ -1,21 +1,21 @@
 ---
 title: Links
 links:
+  - title: Portfolio
+    description: My portfolio, resume and projects.
+    website: https://malto.icu
   - title: GitHub
-    description: Code, projects and the source of this blog itself.
+    description: Code and open-source projects.
     website: https://github.com/MALTOisHERE
-    image: https://blog.malto.icu/img/avatar.png
+  - title: LinkedIn
+    description: Professional profile.
+    website: https://linkedin.com/in/mohamedaitouaarab
   - title: Twitter / X
     description: Shorter thoughts on security and tech.
     website: https://twitter.com/ouaarab_mohamed
-    image: https://blog.malto.icu/img/avatar.png
-  - title: blog.malto.icu (source)
-    description: This blog's own source code, Hugo and hugo-theme-stack.
-    website: https://github.com/MALTOisHERE/blog
-    image: https://blog.malto.icu/img/avatar.png
 menu:
     main:
-        weight: 4
+        weight: 5
         params:
             icon: link
 

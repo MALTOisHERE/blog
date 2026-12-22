@@ -5,24 +5,31 @@ author: "Mohamed AIT OUAARAB"
 comments: false
 menu:
     main:
-        weight: 1
+        weight: 2
         params:
             icon: user
 ---
 
 I'm Mohamed AIT OUAARAB, an Information Systems Security Engineer based in
-Morocco, working as a Pentester & Auditor focused on offensive security:
-finding and fixing vulnerabilities in networks, applications and
-infrastructure through penetration testing, security audits and adversary
-simulation.
+Morocco, working as a Pentester & Auditor focused on offensive security.
 
-This blog is where I write up security news, CVEs and research for other
-practitioners. It's generated and reviewed weekly by
-[huginn](https://github.com/MALTOisHERE/huginn), an automated digest
-pipeline I built, every post lands here as a pull request for me to read
-and merge before it goes live.
+## What I do
 
-**Elsewhere:**
+- **Offensive security & penetration testing:** finding and fixing
+  vulnerabilities in networks, applications and infrastructure through
+  security audits and adversary simulation.
+- **Secure development:** building hardened applications with proper
+  encryption, authentication and access controls.
+- **Incident response:** forensic analysis of security incidents.
+- **Cloud, network & IoT security:** securing infrastructure across cloud
+  environments, networks and embedded systems.
+
+## This blog
+
+I write up security news, CVEs and research here for other practitioners
+to follow.
+
+## Elsewhere
 
 - [Portfolio](https://malto.icu)
 - [GitHub](https://github.com/MALTOisHERE)
