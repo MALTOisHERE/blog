@@ -1,3 +1,20 @@
 /*
     You can add your own custom styles here.
 */
+
+// The sidebar avatar badge (.emoji, from sidebar.emoji in params.toml) is
+// styled by the theme for a single text glyph (line-height/font-size
+// centering). Our override in layouts/partials/sidebar/left.html renders
+// an inline SVG icon there instead, which those text-centering rules don't
+// size or center, so this makes the icon fill and center in that same
+// circle explicitly.
+.sidebar header .site-avatar .emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+        width: 60%;
+        height: 60%;
+    }
+}
