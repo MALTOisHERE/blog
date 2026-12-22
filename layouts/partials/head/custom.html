@@ -1,0 +1,50 @@
+{{/*
+  Site-specific head additions. This file overrides the theme's empty
+  layouts/partials/head/custom.html hook. It adds JSON-LD structured data,
+  which the theme itself does not emit at all, so pages get rich-result
+  eligibility (author, dates) in search without duplicating anything the
+  theme already outputs in head/head.html.
+*/}}
+
+{{- if and .IsPage (eq .Type "post") -}}
+  {{- $description := partial "data/description" . -}}
+  {{- $image := partial "helper/image" (dict "Context" . "Type" "opengraph") -}}
+  {{- $schema := dict
+        "@context" "https://schema.org"
+        "@type" "BlogPosting"
+        "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+        "headline" .Title
+        "description" $description
+        "url" .Permalink
+        "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+        "author" (dict "@type" "Person" "name" (.Params.author | default .Site.Title))
+        "publisher" (dict "@type" "Organization" "name" .Site.Title)
+  -}}
+  {{- if and .Lastmod (ne .Lastmod .Date) -}}
+    {{- $schema = merge $schema (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- end -}}
+  {{- if $image.exists -}}
+    {{- $schema = merge $schema (dict "image" (absURL $image.permalink)) -}}
+  {{- end -}}
+  {{- with .Params.categories -}}
+    {{- $schema = merge $schema (dict "articleSection" (index . 0)) -}}
+  {{- end -}}
+  {{- $avatar := resources.Get "img/avatar.png" -}}
+  {{- if $avatar -}}
+    {{- $schema = merge $schema (dict "publisher" (merge (index $schema "publisher") (dict "logo" (dict "@type" "ImageObject" "url" (absURL $avatar.RelPermalink))))) -}}
+  {{- end -}}
+  <script type="application/ld+json">
+{{ $schema | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+{{- else if .IsHome -}}
+  {{- $schema := dict
+        "@context" "https://schema.org"
+        "@type" "WebSite"
+        "name" .Site.Title
+        "url" .Site.BaseURL
+        "description" (partial "data/description" .)
+  -}}
+  <script type="application/ld+json">
+{{ $schema | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+{{- end -}}
