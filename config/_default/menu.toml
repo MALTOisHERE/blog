@@ -15,10 +15,42 @@ url = "https://github.com/MALTOisHERE"
 [social.params]
 icon = "brand-github"
 
-[[social]] 
+[[social]]
 identifier = "twitter"
 name = "Twitter"
 url = "https://twitter.com/ouaarab_mohamed"
 
 [social.params]
 icon = "brand-twitter"
+
+[[social]]
+identifier = "linkedin"
+name = "LinkedIn"
+url = "https://linkedin.com/in/mohamedaitouaarab"
+
+[social.params]
+icon = "brand-linkedin"
+
+[[social]]
+identifier = "portfolio"
+name = "Portfolio"
+url = "https://malto.icu"
+
+[social.params]
+icon = "world"
+
+[[social]]
+identifier = "discord"
+name = "Discord"
+url = "https://discord.gg/3fcn8aYAzm"
+
+[social.params]
+icon = "brand-discord"
+
+[[social]]
+identifier = "buymeacoffee"
+name = "Buy Me a Coffee"
+url = "https://buymeacoffee.com/malto"
+
+[social.params]
+icon = "coffee"
