@@ -33,5 +33,5 @@ to follow.
 
 - [Portfolio](https://malto.icu)
 - [GitHub](https://github.com/MALTOisHERE)
-- [LinkedIn](https://linkedin.com/in/mohamedaitouaarab)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-ait-ouaarab/)
 - [Twitter / X](https://twitter.com/ouaarab_mohamed)
