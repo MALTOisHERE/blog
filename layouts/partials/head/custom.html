@@ -1,14 +1,22 @@
 {{/*
   Site-specific head additions. This file overrides the theme's empty
-  layouts/partials/head/custom.html hook. It adds JSON-LD structured data,
-  which the theme itself does not emit at all, so pages get rich-result
-  eligibility (author, dates) in search without duplicating anything the
-  theme already outputs in head/head.html.
+  layouts/partials/head/custom.html hook. It adds JSON-LD structured data
+  and og:image dimensions, neither of which the theme emits at all, so
+  pages get rich-result eligibility (author, dates) in search without
+  duplicating anything the theme already outputs in head/head.html.
 */}}
+
+{{- $authorURL := absURL "/about/" -}}
+{{- $sameAs := slice "https://malto.icu" "https://github.com/MALTOisHERE" "https://linkedin.com/in/mohamedaitouaarab" "https://twitter.com/ouaarab_mohamed" -}}
+
+{{- $image := partial "helper/image" (dict "Context" . "Type" "opengraph") -}}
+{{- if $image.exists -}}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+{{- end -}}
 
 {{- if and .IsPage (eq .Type "post") -}}
   {{- $description := partial "data/description" . -}}
-  {{- $image := partial "helper/image" (dict "Context" . "Type" "opengraph") -}}
   {{- $schema := dict
         "@context" "https://schema.org"
         "@type" "BlogPosting"
@@ -17,7 +25,7 @@
         "description" $description
         "url" .Permalink
         "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
-        "author" (dict "@type" "Person" "name" (.Params.author | default .Site.Title))
+        "author" (dict "@type" "Person" "name" (.Params.author | default .Site.Title) "url" $authorURL "sameAs" $sameAs)
         "publisher" (dict "@type" "Organization" "name" .Site.Title)
   -}}
   {{- if and .Lastmod (ne .Lastmod .Date) -}}
@@ -43,6 +51,17 @@
         "name" .Site.Title
         "url" .Site.BaseURL
         "description" (partial "data/description" .)
+  -}}
+  <script type="application/ld+json">
+{{ $schema | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+{{- else if and (eq .Kind "page") (eq .Slug "about") -}}
+  {{- $schema := dict
+        "@context" "https://schema.org"
+        "@type" "Person"
+        "name" (.Params.author | default .Site.Title)
+        "url" .Permalink
+        "sameAs" $sameAs
   -}}
   <script type="application/ld+json">
 {{ $schema | jsonify (dict "indent" "  ") | safeJS }}
