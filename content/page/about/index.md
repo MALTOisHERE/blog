@@ -1,6 +1,7 @@
 ---
 title: "About"
 slug: "about"
+author: "Mohamed AIT OUAARAB"
 comments: false
 menu:
     main:
