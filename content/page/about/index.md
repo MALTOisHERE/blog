@@ -11,8 +11,8 @@ menu:
 ---
 
 I'm Mohamed AIT OUAARAB, an Information Systems Security Engineer based in
-Morocco. I work as a Pentester & Auditor at Valinnov, focused on offensive
-security: finding and fixing vulnerabilities in networks, applications and
+Morocco, working as a Pentester & Auditor focused on offensive security:
+finding and fixing vulnerabilities in networks, applications and
 infrastructure through penetration testing, security audits and adversary
 simulation.
 
