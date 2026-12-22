@@ -5,4 +5,9 @@
         &copy; {{ if ne $since $year }}{{ $since }}-{{ end }}{{ $year }} Mohamed AIT OUAARAB - All rights reserved.
         {{ with .Site.Params.footer.customText }}{{ . }}{{ end }}
     </section>
+    {{ with .Site.Home.OutputFormats.Get "rss" }}
+    <section class="powerby">
+        <a href="{{ .Permalink }}">Subscribe via RSS</a>
+    </section>
+    {{ end }}
 </footer>
